@@ -25,13 +25,20 @@ All future updates, improvements, and related projects will be published there.
 ## 👥 Original Collaborators
 
 <div align="center">
+  <a href="https://github.com/XtoManuel">
+    <img
+      src="https://github.com/XtoManuel.png"
+      width="90"
+      height="90"
+      alt="XtoManuel"
+      style="border-radius: 50%;"
+    >
+  </a>
+
   <h3>
-    <a href="https://github.com/XtoMHA96">
-      <img src="https://github.com/XtoMHA96.png?size=50" alt="XtoManuel" height="50" style="vertical-align:middle; border-radius:50%">
-    </a>
-    &nbsp;
-    <a href="https://github.com/XtoMHA96"><b>XtoManuel</b></a>
+    <a href="https://github.com/XtoManuel">XtoManuel</a>
   </h3>
+  <sub>Original Contributor</sub>
 </div>
 
 ---
